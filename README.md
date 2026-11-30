@@ -1,4 +1,4 @@
-# Peggy’s Timber Yard
+# Miteka Timber Yard
 
 Vanilla JS single-page app (ES modules, hash routing). No build step, no dependencies.
 
